@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background: black;
+}
+
+#gameContainer {
+    position: relative;
+}
+
+canvas {
+    border: 2px solid white;
+    background-size: cover;
+}
+
+#ui {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: white;
+    font-size: 18px;
+}
+
+#gameOverScreen {
+    position: absolute;
+    top: 200px;
+    left: 250px;
+    text-align: center;
+    color: white;
+}
+
+.hidden {
+    display: none;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>떨어지는 토마토 피하기 게임</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="gameContainer">
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <div id="ui">
+        <p>시간: <span id="time">0</span>s</p>
+        <p>HP: <span id="hp">3</span></p>
+    </div>
+
+    <div id="gameOverScreen" class="hidden">
+        <h1>게임 오버</h1>
+        <button onclick="restartGame()">        다시 플레이</button>
+    </div>
+</div>
+
+<audio id="bgm" src="assets/bgm.mp3" loop></audio>
+<audio id="gameoverSound" src="assets/gameover.mp3"></audio>
+
+<script src="js/game.js"></script>
+</body>
+</html>
